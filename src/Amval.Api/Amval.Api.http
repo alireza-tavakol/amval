@@ -1,0 +1,6 @@
+@Amval.Api_HostAddress = http://localhost:5094
+
+GET {{Amval.Api_HostAddress}}/api/messages
+Accept: application/json
+
+###
